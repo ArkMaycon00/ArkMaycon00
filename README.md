@@ -1,22 +1,21 @@
-## Olá, eu sou o Maycon (`@ArkMaycon00`)
+<img align="right" width="330" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" />
 
-Construindo soluções práticas, estudando arquitetura de software e evoluindo um commit por vez.
+### E aí! Eu sou o Maycon 👋
 
-### Em foco agora
-- 🚀 Aperfeiçoando habilidades em desenvolvimento web e backend
-- 📦 Criando repositórios organizados e documentados no GitHub
-- 🤝 Aberto para colaborar em projetos open-source
+Bem-vindo ao meu perfil no GitHub! Aqui compartilho meus estudos, experimentos e projetos em desenvolvimento.
 
-### Stack & Ferramentas
-| Categoria | Tecnologias |
-| :--- | :--- |
-| **Linguagens** | JavaScript, TypeScript, Python |
-| **Frontend** | HTML5, CSS3, React |
-| **Backend & Banco** | Node.js, SQL |
-| **Ferramentas** | Git, GitHub, VS Code, Linux |
+- 🌱 **Aprendendo:** Novas frameworks e padrões de projeto
+- 💡 **Interesses:** Desenvolvimento Web, Automação e Open Source
+- 🎯 **Meta:** Transformar ideias em código funcional
 
-### Métricas
+<br clear="right"/>
+
+### 🛠️ Arsenal Técnico
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=ArkMaycon00&show_icons=true&theme=github_dark&hide_border=true" height="155" />
-  <img src="https://streak-stats.demolab.com?user=ArkMaycon00&theme=github-dark-blue&hide_border=true" height="155" />
+  <img src="https://skillicons.dev/icons?i=js,ts,py,html,css,react,nodejs,git,github,vscode&perline=10" />
 </p>
+
+### 📊 Atividade no GitHub
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArkMaycon00&theme=react-dark&hide_border=true" width="100%" />
+</div>
