@@ -6,26 +6,25 @@
 <!-- Texto digitando sozinho -->
 <div align="center">
   <a href="https://github.com/ArkMaycon00">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Ol%C3%A1%2C+eu+sou+o+Maycon!;Desenvolvedor+de+Software;Apaixonado+por+tecnologia+e+c%C3%B3digo" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=550&lines=Ol%C3%A1%2C+eu+sou+o+Maycon!;Estudante+do+IFRN;Aprendendo+na+pr%C3%A1tica+atrav%C3%A9s+do+c%C3%B3digo" alt="Typing SVG" />
   </a>
 </div>
 
 ---
 
 ### 🚀 Sobre mim
-- 🔭 Atualmente trabalhando em projetos pessoais e aprimorando minhas habilidades.
-- 🌱 Estudando novas arquiteturas, boas práticas e ferramentas modernas.
-- 💬 Me pergunte sobre desenvolvimento, lógica e resolução de problemas.
-- ⚡ Curiosidade: Sempre buscando automatizar tarefas repetitivas.
+- 🎓 Estudante no **IFRN** (Instituto Federal do Rio Grande do Norte).
+- 🌱 Atualmente estudando **Python**, **JavaScript/TypeScript**, **HTML/CSS** e **C++**.
+- 🎯 Próximo passo: mergulhar no ecossistema **Java**.
+- 💻 Meu aprendizado é 100% prático — tudo o que sei e venho evoluindo está registrado nos repositórios aqui do meu GitHub.
+- 🤝 Aberto a dicas, feedbacks nos meus códigos e troca de ideias sobre programação.
 
 ---
 
 ### 🛠️ Tecnologias e Ferramentas
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nodejs,python,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,cpp,java,git,github,vscode" />
 </div>
-
-*(Dica: você pode adicionar ou remover ícones na URL acima separando por vírgula, como `java,docker,mysql,linux`)*
 
 ---
 
