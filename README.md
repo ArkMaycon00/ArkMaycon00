@@ -1,21 +1,18 @@
-<img align="right" width="330" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" />
-
-### E aí! Eu sou o Maycon 👋
-
-Bem-vindo ao meu perfil no GitHub! Aqui compartilho meus estudos, experimentos e projetos em desenvolvimento.
-
-- 🌱 **Aprendendo:** Novas frameworks e padrões de projeto
-- 💡 **Interesses:** Desenvolvimento Web, Automação e Open Source
-- 🎯 **Meta:** Transformar ideias em código funcional
-
-<br clear="right"/>
-
-### 🛠️ Arsenal Técnico
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,py,html,css,react,nodejs,git,github,vscode&perline=10" />
-</p>
-
-### 📊 Atividade no GitHub
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArkMaycon00&theme=react-dark&hide_border=true" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=120&section=header&text=Maycon%20(@ArkMaycon00)&fontSize=32&fontColor=ffffff" width="100%" />
+
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=ArkMaycon00&label=Visitas%20no%20Perfil&color=0e75b6&style=flat-square" alt="Visitas" />
+  </p>
+
+  ### Tecnologias & Ferramentas
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,mysql,docker,git,github,linux" />
+  </a>
+
+  <br/><br/>
+
+  ### Estatísticas
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ArkMaycon00&show_icons=true&theme=onedark&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArkMaycon00&layout=compact&theme=onedark&hide_border=true" />
 </div>
